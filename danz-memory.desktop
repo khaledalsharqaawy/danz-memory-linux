@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=دان زد ميموري
+Name[en]=DanZ Memory
+GenericName=لعبة ذاكرة صوتية
+Comment=لعبة ذاكرة صوتية للمكفوفين: تسمع تسلسل نغمات وترد عليه بالكيبورد
+Comment[en]=Audio memory game: listen to a tone sequence and repeat it on the keyboard
+Exec=danz-memory
+Icon=danz-memory
+Terminal=false
+Categories=Game;LogicGame;
+Keywords=memory;audio;blind;accessibility;لعبة;ذاكرة;نغمات;
+StartupNotify=false
